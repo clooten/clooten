@@ -8,6 +8,8 @@
 
 **Trial attorney and judge with a sales background.**
 
+I built a Claude plugin that does commercial legal work: it sorts contract requests, marks up contracts, applies playbook rules, and reviews deals. Every output is a draft for attorney review.
+
 ## About
 
 I'm a trial attorney and judge with a sales background: 7.5 years in sales, including tech sales.
