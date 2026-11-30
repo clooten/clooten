@@ -37,5 +37,6 @@ Full channel: [youtube.com/@clootenlawyer](https://www.youtube.com/@clootenlawye
 - LinkedIn: [linkedin.com/in/clooten](https://www.linkedin.com/in/clooten)
 - X: [@clooten](https://x.com/clooten)
 - Linktree: [linktr.ee/clooten](https://linktr.ee/clooten)
+- Podcast: [Spotify](https://open.spotify.com/show/2mhauQx4262KWRc9ThzmTU)
 
 <!-- Optional, only if Blaine wants them public: email, phone. Left out of this draft. -->
