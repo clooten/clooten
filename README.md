@@ -22,7 +22,7 @@ I'm a trial attorney and judge with a sales background: 7.5 years in sales, incl
 
 On my channel, Ask a Lawyer, I answer real legal questions in plain language.
 
-Most-watched videos (Blaine to confirm which to feature; view counts as of Nov 29, 2026):
+Most-watched videos (view counts as of Nov 29, 2026):
 
 - [What to do if someone is making false accusations against you](https://www.youtube.com/watch?v=-OTQXuWFZiw) (231K views)
 - [Behind closed doors: what happens at a settlement conference?](https://www.youtube.com/watch?v=9V0MhbavgIE) (6.5K views)
@@ -37,6 +37,5 @@ Full channel: [youtube.com/@clootenlawyer](https://www.youtube.com/@clootenlawye
 - LinkedIn: [linkedin.com/in/clooten](https://www.linkedin.com/in/clooten)
 - X: [@clooten](https://x.com/clooten)
 - Linktree: [linktr.ee/clooten](https://linktr.ee/clooten)
-- Podcast: [SPOTIFY LINK NEEDED] and an Apple Podcasts episode on proactive legal strategy for growing businesses [APPLE LINK NEEDED]
 
 <!-- Optional, only if Blaine wants them public: email, phone. Left out of this draft. -->
