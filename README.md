@@ -17,7 +17,7 @@ I'm a trial attorney and judge with a sales background: many years in sales, inc
 - Trial and appellate attorney at Brownstein Rask, practicing civil and criminal law: personal injury, probate, family law, business, appellate, administrative, eviction, real estate, and business formation. Licensed in Oregon and Washington.
 - Judge for the Beaverton and Pendleton municipal courts.
 - Ran my own firm, Clooten Law, for ten years. Former prosecutor.
-- Before law school, I spent 7.5 years in sales, including inside sales at Splunk. I was part of the team and assisted in closing the first million dollar sale in company history. I've handled hundreds of contracts from both the sales side and the legal side.
+- Before law school, I spent many years in sales, including inside sales at Splunk. I was part of the team and assisted in closing the first million dollar sale in company history. I've handled hundreds of contracts from both the sales side and the legal side.
 - At my firm, attorneys worked under my direction and I trained them. I've managed projects, law clerks, and judicial assistants.
 
 ## Ask a Lawyer (YouTube)
