@@ -12,7 +12,7 @@ I built a Claude plugin that does commercial legal work: it sorts contract reque
 
 ## About
 
-I'm a trial attorney and judge with a sales background: 7.5 years in sales, including tech sales.
+I'm a trial attorney and judge with a sales background: many years in sales, including tech sales.
 
 - Trial and appellate attorney at Brownstein Rask, practicing civil and criminal law: personal injury, probate, family law, business, appellate, administrative, eviction, real estate, and business formation. Licensed in Oregon and Washington.
 - Judge for the Beaverton and Pendleton municipal courts.
