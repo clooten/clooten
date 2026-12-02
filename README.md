@@ -1,10 +1,6 @@
-<!-- DRAFT for Blaine's review. Not published. Goes in the profile repo github.com/clooten/clooten as README.md only after his OK. -->
-
 # Blaine Clooten
 
 <img src="https://github.com/clooten.png" width="150" alt="Blaine Clooten">
-
-<!-- Uses his existing GitHub avatar (confirmed live). Swap the URL for a different photo file in the repo if he prefers another shot. -->
 
 **Trial attorney and judge with a sales background.**
 
@@ -40,5 +36,3 @@ Full channel: [youtube.com/@clootenlawyer](https://www.youtube.com/@clootenlawye
 - X: [@clooten](https://x.com/clooten)
 - Linktree: [linktr.ee/clooten](https://linktr.ee/clooten)
 - Podcast: [Spotify](https://open.spotify.com/show/2mhauQx4262KWRc9ThzmTU)
-
-<!-- Optional, only if Blaine wants them public: email, phone. Left out of this draft. -->
